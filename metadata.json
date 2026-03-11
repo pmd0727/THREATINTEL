@@ -1,0 +1,5 @@
+{
+  "name": "Sentinel - Threat Intelligence Analyst Platform",
+  "description": "A comprehensive simulation platform for threat intelligence analysts to research threat actors, analyze IOCs, and track cyber threat trends.",
+  "requestFramePermissions": []
+}
